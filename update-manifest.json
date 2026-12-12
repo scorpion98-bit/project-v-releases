@@ -1,0 +1,36 @@
+{
+  "version": "1.8.0",
+  "tag": "v1.8.0",
+  "generatedUtc": "2026-12-12T15:22:06.5249158Z",
+  "coreZip": "ProjectV_v1.8.0_Suite_Clean.zip",
+  "masterZip": "VKeyManager_Master.zip",
+  "protectedDirs": [
+    "Models",
+    "Runtime",
+    "Data",
+    "KeyManager/Keys"
+  ],
+  "coreFiles": [
+    {
+      "path": "ProjectV.exe",
+      "size": 3261680,
+      "sha256": "acf357e54ac303f83aaeacf7becb032b64aaacefda2cc2f320beb3ace60add01"
+    },
+    {
+      "path": "Uninstall.exe",
+      "size": 33520,
+      "sha256": "f9755528f9fb0dc318e1ae3b69386c5e88e0aea008de20e4a38788d77bfabb73"
+    },
+    {
+      "path": "V.O.I.D.exe",
+      "size": 3305200,
+      "sha256": "0332bed01a506b664715eaf87091dcbf0ea13da009f123f806b577f107f0dfc8"
+    },
+    {
+      "path": "Vi-ew.exe",
+      "size": 1193200,
+      "sha256": "442924be41e0dd82610d4e986d610b08717ece3d47695460c4cc89525047f19a"
+    }
+  ],
+  "masterFiles": []
+}
