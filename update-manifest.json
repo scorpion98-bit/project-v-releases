@@ -1,8 +1,8 @@
 {
-  "version": "1.9.0",
-  "tag": "v1.9.0",
-  "generatedUtc": "2026-12-20T23:41:25.3067063Z",
-  "coreZip": "ProjectV_v1.9.0_Suite_Clean.zip",
+  "version": "1.9.1",
+  "tag": "v1.9.1",
+  "generatedUtc": "2026-12-21T00:10:31.0605966Z",
+  "coreZip": "ProjectV_v1.9.1_Suite_Clean.zip",
   "masterZip": "VKeyManager_Master.zip",
   "protectedDirs": [
     "Models",
@@ -18,23 +18,23 @@
     },
     {
       "path": "ProjectV.deps.json",
-      "sha256": "cf094259019739d9609702564c740724bfb11a3420fd3d12ecb270673aaaa2ea",
+      "sha256": "d9e8e64d95911a511f57fe70d9604990268d309f5a823520504463ebeec52a6b",
       "size": 1688
     },
     {
       "path": "ProjectV.dll",
-      "sha256": "c6108d2d622f67627bfa14059e7f1b109a2b60ab4a8ac4e31c140ca4858f672b",
+      "sha256": "508e16edfc54a819521e7777c0745724b25b8c9963dca8ac95679d82ac13d43f",
       "size": 3670016
     },
     {
       "path": "ProjectV.exe",
-      "sha256": "51e5eda097dc3ae44bfd3010de55212d52da65d54da833fe8d2536bc8813d630",
+      "sha256": "ffddd8f5a0212e6ccbc6220e82a722c6c560e511b341161d278bf46d814db978",
       "size": 323824
     },
     {
       "path": "ProjectV.runtimeconfig.json",
-      "sha256": "58fef256e0d8069f4c9cb6f9406e93d94a28d6e85b37e7cc09915b715a30128c",
-      "size": 810
+      "sha256": "70fc301f1c33668d5e5b5ef4863dadf1f7714e4f7c4cc849fe01fae315d61012",
+      "size": 845
     },
     {
       "path": "System.Management.dll",
@@ -53,23 +53,23 @@
     },
     {
       "path": "V.O.I.D.deps.json",
-      "sha256": "09f4c7ceb79b9d4d02df7cf64100f145c09752965a08f099da447dc420db73f1",
+      "sha256": "4a404e194fa4fca99c3fdbb1dc6a3ed90caecad60b133f2731904d72fd891d3f",
       "size": 1685
     },
     {
       "path": "V.O.I.D.dll",
-      "sha256": "836c248fcaa615f77080602ece3dead500ba2a8d895db4136a568f708473e502",
+      "sha256": "6a3119f0e3061317645a181aeb1e447387308c30728d41901174a3c4d119ce91",
       "size": 3829248
     },
     {
       "path": "V.O.I.D.exe",
-      "sha256": "93d1ab10f613874ec237c711e57d73677fb8f8c0dceaa191f8dc0d5c0ecc9eb7",
+      "sha256": "f8dea86056836136b2415e5d83e9e5655d022d6f91377c43b4fbe9d856f94030",
       "size": 336112
     },
     {
       "path": "V.O.I.D.runtimeconfig.json",
-      "sha256": "58fef256e0d8069f4c9cb6f9406e93d94a28d6e85b37e7cc09915b715a30128c",
-      "size": 810
+      "sha256": "70fc301f1c33668d5e5b5ef4863dadf1f7714e4f7c4cc849fe01fae315d61012",
+      "size": 845
     },
     {
       "path": "Vi-ew-Host.exe",
@@ -78,7 +78,7 @@
     },
     {
       "path": "Vi-ew.deps.json",
-      "sha256": "13d5d5f72ecd30253d415949482ca4c94cdc8dbd22e6f2730b10690dc94b5c1c",
+      "sha256": "1715fa564c6baecf43e1fec71fa48ee2c80e8981cef036431a6f49bf1e358467",
       "size": 1102
     },
     {
@@ -88,13 +88,13 @@
     },
     {
       "path": "Vi-ew.exe",
-      "sha256": "cc681f6c48d114fec86556c3737bf75454eff27911ebdc3a32477cd7655d7fa7",
+      "sha256": "4fbc6f2d45c8f50ad0dfc48837d0bcc8b9d25efe8b58b370e93c11f9730432d5",
       "size": 324336
     },
     {
       "path": "Vi-ew.runtimeconfig.json",
-      "sha256": "58fef256e0d8069f4c9cb6f9406e93d94a28d6e85b37e7cc09915b715a30128c",
-      "size": 810
+      "sha256": "70fc301f1c33668d5e5b5ef4863dadf1f7714e4f7c4cc849fe01fae315d61012",
+      "size": 845
     },
     {
       "path": "Lib/DotNet/host/fxr/10.0.16/hostfxr.dll",
