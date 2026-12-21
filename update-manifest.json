@@ -1,7 +1,7 @@
 {
   "version": "1.9.1",
   "tag": "v1.9.1",
-  "generatedUtc": "2026-12-21T00:10:31.0605966Z",
+  "generatedUtc": "2026-12-21T06:01:05.9888626Z",
   "coreZip": "ProjectV_v1.9.1_Suite_Clean.zip",
   "masterZip": "VKeyManager_Master.zip",
   "protectedDirs": [
@@ -12,18 +12,13 @@
   ],
   "coreFiles": [
     {
-      "path": "New Text Document.txt",
-      "sha256": "4c3642e83a47593cdb22e54e2f163b435200f43384ac935adeeb98058b1451b2",
-      "size": 1442039
-    },
-    {
       "path": "ProjectV.deps.json",
       "sha256": "d9e8e64d95911a511f57fe70d9604990268d309f5a823520504463ebeec52a6b",
       "size": 1688
     },
     {
       "path": "ProjectV.dll",
-      "sha256": "508e16edfc54a819521e7777c0745724b25b8c9963dca8ac95679d82ac13d43f",
+      "sha256": "b9cc3dd51093c32a46fb66c99f3208de02232363e69596d6a5f91522e31daba8",
       "size": 3670016
     },
     {
@@ -33,8 +28,8 @@
     },
     {
       "path": "ProjectV.runtimeconfig.json",
-      "sha256": "70fc301f1c33668d5e5b5ef4863dadf1f7714e4f7c4cc849fe01fae315d61012",
-      "size": 845
+      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
+      "size": 386
     },
     {
       "path": "System.Management.dll",
@@ -58,7 +53,7 @@
     },
     {
       "path": "V.O.I.D.dll",
-      "sha256": "6a3119f0e3061317645a181aeb1e447387308c30728d41901174a3c4d119ce91",
+      "sha256": "22a09976a75c42c6496acd7e5ab6f1ed60861610ec3dae23c5cdc2add67f2d03",
       "size": 3829248
     },
     {
@@ -68,8 +63,8 @@
     },
     {
       "path": "V.O.I.D.runtimeconfig.json",
-      "sha256": "70fc301f1c33668d5e5b5ef4863dadf1f7714e4f7c4cc849fe01fae315d61012",
-      "size": 845
+      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
+      "size": 386
     },
     {
       "path": "Vi-ew-Host.exe",
@@ -93,8 +88,8 @@
     },
     {
       "path": "Vi-ew.runtimeconfig.json",
-      "sha256": "70fc301f1c33668d5e5b5ef4863dadf1f7714e4f7c4cc849fe01fae315d61012",
-      "size": 845
+      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
+      "size": 386
     },
     {
       "path": "Lib/DotNet/host/fxr/10.0.16/hostfxr.dll",
