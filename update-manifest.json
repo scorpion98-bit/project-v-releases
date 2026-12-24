@@ -1,8 +1,8 @@
 {
-  "version": "1.9.1",
-  "tag": "v1.9.1",
-  "generatedUtc": "2026-12-21T06:01:05.9888626Z",
-  "coreZip": "ProjectV_v1.9.1_Suite_Clean.zip",
+  "version": "1.9.2",
+  "tag": "v1.9.2",
+  "generatedUtc": "2026-12-24T01:57:29.9076739Z",
+  "coreZip": "ProjectV_v1.9.2_Suite_Clean.zip",
   "masterZip": "VKeyManager_Master.zip",
   "protectedDirs": [
     "Models",
@@ -18,8 +18,8 @@
     },
     {
       "path": "ProjectV.dll",
-      "sha256": "b9cc3dd51093c32a46fb66c99f3208de02232363e69596d6a5f91522e31daba8",
-      "size": 3670016
+      "sha256": "ed9465f05dc50fa2a111f7991c67882906a44fecb7f35358d37027709f1c2fa6",
+      "size": 4042240
     },
     {
       "path": "ProjectV.exe",
@@ -53,8 +53,8 @@
     },
     {
       "path": "V.O.I.D.dll",
-      "sha256": "22a09976a75c42c6496acd7e5ab6f1ed60861610ec3dae23c5cdc2add67f2d03",
-      "size": 3829248
+      "sha256": "56c391c25018764f11094d83546ac6f24a84de952c65ecbb64ce900e7da4e3aa",
+      "size": 4221952
     },
     {
       "path": "V.O.I.D.exe",
