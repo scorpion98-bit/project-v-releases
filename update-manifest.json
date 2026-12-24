@@ -1,7 +1,7 @@
 {
   "version": "1.9.2",
   "tag": "v1.9.2",
-  "generatedUtc": "2026-12-24T01:57:29.9076739Z",
+  "generatedUtc": "2026-12-24T04:19:23.9334401Z",
   "coreZip": "ProjectV_v1.9.2_Suite_Clean.zip",
   "masterZip": "VKeyManager_Master.zip",
   "protectedDirs": [
@@ -18,13 +18,13 @@
     },
     {
       "path": "ProjectV.dll",
-      "sha256": "ed9465f05dc50fa2a111f7991c67882906a44fecb7f35358d37027709f1c2fa6",
-      "size": 4042240
+      "sha256": "5ac17fd3319c53dccff34c70488e7e0786ec0a51647913cd82f972fae557d4fb",
+      "size": 4083712
     },
     {
       "path": "ProjectV.exe",
-      "sha256": "ffddd8f5a0212e6ccbc6220e82a722c6c560e511b341161d278bf46d814db978",
-      "size": 323824
+      "sha256": "8cb06ef6790b62ee3c10e6c4d403d9c990882bc2364e5d495a472a6893486e3f",
+      "size": 323312
     },
     {
       "path": "ProjectV.runtimeconfig.json",
@@ -53,13 +53,13 @@
     },
     {
       "path": "V.O.I.D.dll",
-      "sha256": "56c391c25018764f11094d83546ac6f24a84de952c65ecbb64ce900e7da4e3aa",
-      "size": 4221952
+      "sha256": "42842b7e49192bb74b065ea655d51b9a9ee72790a4f827df2c65261f2b84f708",
+      "size": 4264960
     },
     {
       "path": "V.O.I.D.exe",
-      "sha256": "f8dea86056836136b2415e5d83e9e5655d022d6f91377c43b4fbe9d856f94030",
-      "size": 336112
+      "sha256": "40efeed4d0cbf2478f01b6bb549d9e56f2a7284d9594a9e7a1042f79be205dff",
+      "size": 335600
     },
     {
       "path": "V.O.I.D.runtimeconfig.json",
