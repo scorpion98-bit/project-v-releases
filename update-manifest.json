@@ -1,8 +1,8 @@
 {
   "version": "1.9.2",
   "tag": "v1.9.2",
-  "generatedUtc": "2026-12-24T04:19:23.9334401Z",
-  "coreZip": "ProjectV_v1.9.2_Suite_Clean.zip",
+  "generatedUtc": "2026-12-21T06:01:05.9888626Z",
+  "coreZip": "ProjectV_v1.9.1_Suite_Clean.zip",
   "masterZip": "VKeyManager_Master.zip",
   "protectedDirs": [
     "Models",
@@ -11,86 +11,6 @@
     "KeyManager/Keys"
   ],
   "coreFiles": [
-    {
-      "path": "ProjectV.deps.json",
-      "sha256": "d9e8e64d95911a511f57fe70d9604990268d309f5a823520504463ebeec52a6b",
-      "size": 1688
-    },
-    {
-      "path": "ProjectV.dll",
-      "sha256": "5ac17fd3319c53dccff34c70488e7e0786ec0a51647913cd82f972fae557d4fb",
-      "size": 4083712
-    },
-    {
-      "path": "ProjectV.exe",
-      "sha256": "8cb06ef6790b62ee3c10e6c4d403d9c990882bc2364e5d495a472a6893486e3f",
-      "size": 323312
-    },
-    {
-      "path": "ProjectV.runtimeconfig.json",
-      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
-      "size": 386
-    },
-    {
-      "path": "System.Management.dll",
-      "sha256": "9282fc156602b206e0d46a64b8acb465776dfb67ad1694a2df7237d9eece120a",
-      "size": 314632
-    },
-    {
-      "path": "System.Speech.dll",
-      "sha256": "fd15b6eada84daae6bc93a7638bccc64e54e919165ae863f64bb53e59a99ec01",
-      "size": 686904
-    },
-    {
-      "path": "Uninstall.exe",
-      "sha256": "44ddeaf5e09ff062483425caf7cd1d16792264cb7b8cadb32999cbd54dd027e3",
-      "size": 35056
-    },
-    {
-      "path": "V.O.I.D.deps.json",
-      "sha256": "4a404e194fa4fca99c3fdbb1dc6a3ed90caecad60b133f2731904d72fd891d3f",
-      "size": 1685
-    },
-    {
-      "path": "V.O.I.D.dll",
-      "sha256": "42842b7e49192bb74b065ea655d51b9a9ee72790a4f827df2c65261f2b84f708",
-      "size": 4264960
-    },
-    {
-      "path": "V.O.I.D.exe",
-      "sha256": "40efeed4d0cbf2478f01b6bb549d9e56f2a7284d9594a9e7a1042f79be205dff",
-      "size": 335600
-    },
-    {
-      "path": "V.O.I.D.runtimeconfig.json",
-      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
-      "size": 386
-    },
-    {
-      "path": "Vi-ew-Host.exe",
-      "sha256": "b68457b8a008bdff4f2d2e266161fc25bbbd47f61ebd36c423f2cf59ecc6cea9",
-      "size": 1102064
-    },
-    {
-      "path": "Vi-ew.deps.json",
-      "sha256": "1715fa564c6baecf43e1fec71fa48ee2c80e8981cef036431a6f49bf1e358467",
-      "size": 1102
-    },
-    {
-      "path": "Vi-ew.dll",
-      "sha256": "d984fda1d189f0b7c67481a8b51475d6528c46ad1d9f1a99245fc6b31a710e78",
-      "size": 1114624
-    },
-    {
-      "path": "Vi-ew.exe",
-      "sha256": "4fbc6f2d45c8f50ad0dfc48837d0bcc8b9d25efe8b58b370e93c11f9730432d5",
-      "size": 324336
-    },
-    {
-      "path": "Vi-ew.runtimeconfig.json",
-      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
-      "size": 386
-    },
     {
       "path": "Lib/DotNet/host/fxr/10.0.16/hostfxr.dll",
       "sha256": "a9079f418d751ceb5242da26c18eebc902cf7d6a5f736cccaad0da050fd9ab12",
@@ -172,12 +92,12 @@
       "size": 116520
     },
     {
-      "path": "Lib/DotNet/shared/Microsoft.NETCore.App/10.0.16/mscordaccore.dll",
+      "path": "Lib/DotNet/shared/Microsoft.NETCore.App/10.0.16/mscordaccore_amd64_amd64_10.0.1626.57010.dll",
       "sha256": "2148bcf82ee5cb627084cefcf6d5a7545ddcfade2da273d8344cc1d5237ef398",
       "size": 1356120
     },
     {
-      "path": "Lib/DotNet/shared/Microsoft.NETCore.App/10.0.16/mscordaccore_amd64_amd64_10.0.1626.57010.dll",
+      "path": "Lib/DotNet/shared/Microsoft.NETCore.App/10.0.16/mscordaccore.dll",
       "sha256": "2148bcf82ee5cb627084cefcf6d5a7545ddcfade2da273d8344cc1d5237ef398",
       "size": 1356120
     },
@@ -1365,6 +1285,86 @@
       "path": "Lib/DotNet/shared/Microsoft.WindowsDesktop.App/10.0.16/wpfgfx_cor3.dll",
       "sha256": "2df695da6dbc67e4c1edcd61755401289821f8c53814f3c0b9beb381229af12c",
       "size": 1956648
+    },
+    {
+      "path": "ProjectV.deps.json",
+      "sha256": "d9e8e64d95911a511f57fe70d9604990268d309f5a823520504463ebeec52a6b",
+      "size": 1688
+    },
+    {
+      "path": "ProjectV.dll",
+      "sha256": "438902d64bf5225fb425f3cc1f6a6a5c1b47a3ec8cd51617ea57b2d93a86ba12",
+      "size": 4086000
+    },
+    {
+      "path": "ProjectV.exe",
+      "sha256": "8cb06ef6790b62ee3c10e6c4d403d9c990882bc2364e5d495a472a6893486e3f",
+      "size": 323312
+    },
+    {
+      "path": "ProjectV.runtimeconfig.json",
+      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
+      "size": 386
+    },
+    {
+      "path": "System.Management.dll",
+      "sha256": "9282fc156602b206e0d46a64b8acb465776dfb67ad1694a2df7237d9eece120a",
+      "size": 314632
+    },
+    {
+      "path": "System.Speech.dll",
+      "sha256": "fd15b6eada84daae6bc93a7638bccc64e54e919165ae863f64bb53e59a99ec01",
+      "size": 686904
+    },
+    {
+      "path": "Uninstall.exe",
+      "sha256": "44ddeaf5e09ff062483425caf7cd1d16792264cb7b8cadb32999cbd54dd027e3",
+      "size": 35056
+    },
+    {
+      "path": "V.O.I.D.deps.json",
+      "sha256": "4a404e194fa4fca99c3fdbb1dc6a3ed90caecad60b133f2731904d72fd891d3f",
+      "size": 1685
+    },
+    {
+      "path": "V.O.I.D.dll",
+      "sha256": "70812db8ad213607f5719fae81259112a81d421d3a56990f86459db05d0e6a08",
+      "size": 4484336
+    },
+    {
+      "path": "V.O.I.D.exe",
+      "sha256": "40efeed4d0cbf2478f01b6bb549d9e56f2a7284d9594a9e7a1042f79be205dff",
+      "size": 335600
+    },
+    {
+      "path": "V.O.I.D.runtimeconfig.json",
+      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
+      "size": 386
+    },
+    {
+      "path": "Vi-ew-Host.exe",
+      "sha256": "275a77ed507dd8c0ad6f1dbcf631a5146715283ba7901038e6fd175b018884a9",
+      "size": 1259760
+    },
+    {
+      "path": "Vi-ew.deps.json",
+      "sha256": "1715fa564c6baecf43e1fec71fa48ee2c80e8981cef036431a6f49bf1e358467",
+      "size": 1102
+    },
+    {
+      "path": "Vi-ew.dll",
+      "sha256": "8122a9b7ffe4fda697ddb55f5b885a0321fa966b31a1b6d444fac7d21e27bf37",
+      "size": 1279728
+    },
+    {
+      "path": "Vi-ew.exe",
+      "sha256": "4fbc6f2d45c8f50ad0dfc48837d0bcc8b9d25efe8b58b370e93c11f9730432d5",
+      "size": 324336
+    },
+    {
+      "path": "Vi-ew.runtimeconfig.json",
+      "sha256": "54944dfb8d0a5e7241e10126663aefb43543595470749948d1e59c062392e49f",
+      "size": 386
     }
   ],
   "masterFiles": []
